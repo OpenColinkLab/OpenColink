@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="icon/OpenColink-horizontal.gif" alt="OpenColink" width="960">
+  <img src="icon/OpenColink-horizontal.png" alt="OpenColink" width="960">
 </p>
 
 <p align="center">
@@ -116,8 +116,4 @@ An **Apache-2.0 release** must be made under an **immutable tag** and include th
 | [Open Development Note](LICENSES/OPEN_DEVELOPMENT_NOTE.md) | Non-binding description of the project's sustainable open-development approach. |
 | [Commercial License Agreement Template](LICENSES/OpenColink-Commercial-License-Agreement-TEMPLATE.md) | Public, non-binding reference template for specific authorization needs. |
 
-<p align="center">
-  <a href="https://repobeats.com/Chsier/OpenColink?theme=dark&amp;size=large&amp;period=14">
-    <img src="https://repobeats.com/Chsier/OpenColink?theme=dark&amp;size=large&amp;period=14" alt="OpenColink repository activity over the last 14 days">
-  </a>
-</p>
+![Repobeats analytics](https://repobeats.com/ColinkLab/OpenColink?theme=light&size=medium&period=30)

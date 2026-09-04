@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="icon/OpenColink-horizontal.gif" alt="OpenColink" width="960">
+  <img src="icon/OpenColink-horizontal.png" alt="OpenColink" width="960">
 </p>
 
 
@@ -118,8 +118,4 @@
 | [Open Development Note](LICENSES/OPEN_DEVELOPMENT_NOTE.md) | 对项目可持续开放开发方式的非约束性说明。 |
 | [Commercial License Agreement Template](LICENSES/OpenColink-Commercial-License-Agreement-TEMPLATE.md) | 可针对特定授权需求调整的公开、非约束性参考模版。 |
 
-<p align="center">
-  <a href="https://repobeats.com/Chsier/OpenColink?theme=dark&amp;size=large&amp;period=14">
-    <img src="https://repobeats.com/Chsier/OpenColink?theme=dark&amp;size=large&amp;period=14" alt="OpenColink 过去 14 天的仓库活动">
-  </a>
-</p>
+![Repobeats analytics](https://repobeats.com/ColinkLab/OpenColink?theme=light&size=medium&period=30)
