@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="icon/OpenColink-horizontal.png" alt="OpenColink" width="960">
+  <img src="icon/OpenColink-horizontal.png?v=20260904" alt="OpenColink 标识" width="960">
 </p>
 
 
