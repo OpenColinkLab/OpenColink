@@ -1,0 +1,23 @@
+OpenColink Repository License Notice
+
+Copyright (c) 2026 [OpenColink Project Owner]. All rights reserved except
+as expressly stated below.
+
+This repository is multi-licensed. Apache License 2.0 does not apply to the
+repository as a whole. A project material is licensed under Apache License
+2.0 only when it is expressly identified as Apache-2.0 material in a released
+LICENSES/OPEN_SOURCE_MANIFEST.yml and carries the corresponding source,
+directory, or artifact license notice.
+
+All other project materials are proprietary OpenColink Commercial Materials.
+No license is granted for proprietary materials except for any limited
+permissions required by the terms of the hosting service for public access or
+forking, or under a separately accepted OpenColink commercial agreement or
+other written agreement signed by the copyright owner. Public hosting does not
+grant an Apache License 2.0 license for a proprietary material.
+
+The canonical Apache License 2.0 text is stored at LICENSES/Apache-2.0.txt
+solely for future expressly designated Apache-2.0 materials. Its presence does
+not by itself designate any project material as Apache-2.0 material.
+
+See LICENSES/LICENSING.md for the authoritative repository licensing policy.

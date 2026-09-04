@@ -1,0 +1,11 @@
+# This file is the authoritative record of deliberate Apache-2.0 releases.
+# An empty list means no OpenColink project component has been designated as
+# Apache-2.0 material yet. Each future designation must include the release
+# tag, immutable commit, component, paths or artifact hashes, and a public
+# source location. The Apache license text stored in LICENSES/ does not change
+# that default.
+schema_version: 1
+policy_version: 1
+default_status: proprietary
+designation_authority: "[OpenColink Project Owner]"
+release_designations: []

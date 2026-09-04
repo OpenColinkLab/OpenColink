@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 866 666" role="img" aria-labelledby="diagram-title diagram-desc" preserveAspectRatio="xMidYMid meet"><metadata>Generated from OpenColink-Arch.drawio; source-sha256=5571d8fdf33f3ef03dc8712c2579dff4df0035d788fdc44a308749b50a0347bc</metadata><title id="diagram-title">OpenColink System Architecture</title><desc id="diagram-desc">Layered OpenColink architecture and feedback relationships exported from the Draw.io source.</desc><defs>
+  <style>
+    :root {
+      --diagram-bg: #ffffff;
+      --diagram-border: #8c959f;
+      --node-fill: #f5f5f5;
+      --node-stroke: #666666;
+      --node-text: #333333;
+      --app-fill: #f8cecc;
+      --app-stroke: #b85450;
+      --ai-fill: #ffe6cc;
+      --ai-stroke: #d79b00;
+      --edge-magenta: #c7287a;
+      --edge-blue: #3b73b9;
+      --shadow-color: #1f2328;
+    }
+    .diagram-surface { fill: var(--diagram-bg); stroke: var(--diagram-border); stroke-width: 1.6; }
+    .node { stroke-width: 1.4; filter: url(#node-shadow); }
+    .node-neutral { fill: var(--node-fill); stroke: var(--node-stroke); }
+    .node-app { fill: var(--app-fill); stroke: var(--app-stroke); }
+    .node-ai { fill: var(--ai-fill); stroke: var(--ai-stroke); }
+    .node-label { fill: var(--node-text); font-family: Georgia, "Times New Roman", serif; font-weight: 700; }
+    .legend-app { fill: var(--app-fill); stroke: var(--app-stroke); stroke-width: 1.2; }
+    .legend-ai { fill: var(--ai-fill); stroke: var(--ai-stroke); stroke-width: 1.2; }
+    .legend-neutral { fill: var(--node-fill); stroke: var(--node-stroke); stroke-width: 1.2; }
+    .edge { fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+    .edge-magenta { stroke: var(--edge-magenta); }
+    .edge-blue { stroke: var(--edge-blue); }
+  </style>
+  <filter id="node-shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="var(--shadow-color)" flood-opacity="0.28" /></filter>
+  <marker id="arrow-magenta" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="var(--edge-magenta)" /></marker>
+  <marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="var(--edge-blue)" /></marker>
+</defs><rect class="diagram-surface" x="0" y="0" width="850" height="650" rx="28" /><path class="edge edge-magenta" d="M439 190 H490" marker-end="url(#arrow-magenta)" /><path class="edge edge-magenta" d="M439 307 H545 V227" marker-end="url(#arrow-magenta)" /><path class="edge edge-magenta" d="M439 414 H595 V227" marker-end="url(#arrow-magenta)" /><path class="edge edge-magenta" d="M709 519 H825 V190 H790" marker-end="url(#arrow-magenta)" /><path class="edge edge-magenta" d="M640 153 V130 H454 V104" marker-end="url(#arrow-magenta)" /><path class="edge edge-blue" d="M199 67 H90 V205" marker-end="url(#arrow-blue)" /><path class="edge edge-blue" d="M125 245 H165 V190 H199" marker-end="url(#arrow-blue)" /><path class="edge edge-blue" d="M125 307 H199" marker-end="url(#arrow-blue)" /><path class="edge edge-blue" d="M125 345 H165 V414 H199" marker-end="url(#arrow-blue)" /><path class="edge edge-blue" d="M90 385 V519 H199" marker-end="url(#arrow-blue)" />
+<rect class="node node-app" x="199" y="30" width="510" height="73.74" rx="12" /><text class="node-label" x="454" y="66.87" font-size="30" text-anchor="middle" dominant-baseline="middle">Multi Agents</text>
+<rect class="node node-neutral" x="199" y="152.9" width="240" height="73.74" rx="12" /><text class="node-label" x="319" y="189.77" font-size="30" text-anchor="middle" dominant-baseline="middle">TRANS</text>
+<rect class="node node-neutral" x="199" y="269.65" width="240" height="73.74" rx="12" /><text class="node-label" x="319" y="306.52" font-size="30" text-anchor="middle" dominant-baseline="middle">IP</text>
+<rect class="node node-neutral" x="199" y="376.57" width="240" height="73.74" rx="12" /><text class="node-label" x="319" y="413.44" font-size="30" text-anchor="middle" dominant-baseline="middle">MAC</text>
+<rect class="node node-neutral" x="199" y="482.26" width="510" height="73.74" rx="12" /><text class="node-label" x="454" y="519.13" font-size="30" text-anchor="middle" dominant-baseline="middle">PHY</text>
+<rect class="node node-ai" x="490" y="152.9" width="300" height="73.74" rx="12" /><text class="node-label" x="640" y="189.77" font-size="24" text-anchor="middle" dominant-baseline="middle">ISAC Acquisition Arch</text>
+<rect class="node node-neutral" x="55" y="205" width="70" height="180" rx="12" /><text class="node-label" x="90" y="295" font-size="25" text-anchor="middle" dominant-baseline="middle" transform="rotate(90 90 295)">Feedback</text>
+<rect class="legend-app" x="118" y="584" width="30" height="35" rx="5" /><text class="node-label" x="327" y="602" font-size="22" text-anchor="middle" dominant-baseline="middle">Soon for OpenColink</text><rect class="legend-ai" x="158" y="584" width="30" height="35" rx="5" /><rect class="legend-neutral" x="488" y="584" width="30" height="35" rx="5" /><text class="node-label" x="659" y="602" font-size="22" text-anchor="middle" dominant-baseline="middle">Still in internal testing</text></svg>
