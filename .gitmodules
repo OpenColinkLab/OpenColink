@@ -1,0 +1,4 @@
+[submodule "tools/OpenColinkTools"]
+	path = tools/OpenColinkTools
+	url = https://github.com/Chsier/OpenColinkTools.git
+	branch = main
