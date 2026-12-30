@@ -1,0 +1,5 @@
+# Rust build output
+target/
+
+# Project-local Codex hooks contain private session state.
+/.codex/
